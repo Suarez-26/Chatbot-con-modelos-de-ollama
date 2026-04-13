@@ -22,3 +22,13 @@ while True:
     print("Bot: ", respuesta)
 
     historial.append({"role": "assistant", "content": respuesta})
+
+# chatbot sencillo con modelo de ollama en local
+# con ejecusiokn solo en la terminal 
+
+# para ejecutar el chatbot se debe tener ollama instalado y corriendo
+# y se debe tener el modelo deepseek-r1:7b descargado
+# para descargar el modelo se debe ejecutar el comando: ollama pull deepseek-r1:7b
+
+# modelo utilizado: deepseek-r1:7b
+
